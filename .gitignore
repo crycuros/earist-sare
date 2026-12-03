@@ -1,0 +1,30 @@
+# Dependencies
+node_modules/
+client/node_modules/
+
+# Build output
+client/dist/
+dist/
+
+# Runtime SQLite database & WAL files (auto-seeded by server/db.js)
+database.sqlite
+database.sqlite-shm
+database.sqlite-wal
+
+# User uploads, avatars & system backups (auto-created on server start)
+uploads/
+backups/
+scratch/
+
+# Environment variables & logs
+.env
+.env.*
+*.log
+npm-debug.log*
+
+# OS & Editor files
+.DS_Store
+Thumbs.db
+.vscode/*
+!.vscode/extensions.json
+.idea/

@@ -1,0 +1,34 @@
+{
+  "name": "earist-student-academic-resource-exchange",
+  "version": "1.0.0",
+  "description": "Student Academic Resource Exchange Web System for EARIST (SYSAD 2026)",
+  "main": "server/index.js",
+  "scripts": {
+    "start": "node server/index.js",
+    "server": "node server/index.js",
+    "client": "npm run dev --prefix client",
+    "build": "npm run build --prefix client",
+    "seed": "node server/db.js"
+  },
+  "keywords": [
+    "earist",
+    "sysad",
+    "academic-resource-exchange",
+    "student-portal",
+    "dfd"
+  ],
+  "author": "Baron, Bernardo, Pinlac, Miranda",
+  "license": "ISC",
+  "dependencies": {
+    "archiver": "^7.0.1",
+    "bcryptjs": "^3.0.3",
+    "better-sqlite3": "^12.6.2",
+    "cors": "^2.8.5",
+    "express": "^5.2.1",
+    "jsonwebtoken": "^9.0.3",
+    "multer": "^2.0.2",
+    "otplib": "^12.0.1",
+    "pdf-parse": "^2.4.5",
+    "qrcode": "^1.5.4"
+  }
+}
